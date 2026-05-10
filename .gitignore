@@ -1,0 +1,12 @@
+node_modules/
+
+# Python / Backend ignores (Highly Recommended to prevent pushing secrets/large files)
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment variables (CRITICAL: Do not push API keys to GitHub!)
+.env
+.env.*
+!.env.example
